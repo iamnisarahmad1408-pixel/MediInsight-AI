@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.streamlit/secrets.toml
+.DS_Store
+.ipynb_checkpoints/
+models/*.pkl
+models/*.joblib
