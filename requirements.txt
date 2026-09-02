@@ -1,0 +1,9 @@
+# MediInsight AI - pinned dependencies (verified with Python 3.12)
+streamlit==1.62.0
+pandas==3.0.5
+numpy==2.5.2
+plotly==7.0.0
+scikit-learn==1.9.0
+openpyxl==3.1.5
+xlrd==2.0.2
+requests==2.34.2
